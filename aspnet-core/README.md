@@ -1,6 +1,6 @@
 # ASP.NET Core interview questions
 
-[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the ASP.NET Core practice demo](https://www.mentaro.app/demo?topic=aspnet-core&utm_source=github)
+[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the ASP.NET Core practice demo](https://www.mentaro.app/demo/aspnet-core?utm_source=github)
 
 ## Foundations
 
@@ -70,4 +70,4 @@ The app may see only its internal HTTP connection. Configure forwarded headers f
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the ASP.NET Core practice demo](https://www.mentaro.app/demo?topic=aspnet-core&utm_source=github)
+[Try the ASP.NET Core practice demo](https://www.mentaro.app/demo/aspnet-core?utm_source=github)

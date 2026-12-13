@@ -1,6 +1,6 @@
 # Linux interview questions
 
-[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the Linux practice demo](https://www.mentaro.app/demo?topic=linux&utm_source=github)
+[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the Linux practice demo](https://www.mentaro.app/demo/linux?utm_source=github)
 
 ## Foundations
 
@@ -70,4 +70,4 @@ Correlate device latency and queue depth with process or cgroup I/O and workload
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the Linux practice demo](https://www.mentaro.app/demo?topic=linux&utm_source=github)
+[Try the Linux practice demo](https://www.mentaro.app/demo/linux?utm_source=github)

@@ -1,6 +1,6 @@
 # Go interview questions
 
-[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the Go practice demo](https://www.mentaro.app/demo?topic=go&utm_source=github)
+[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the Go practice demo](https://www.mentaro.app/demo/go?utm_source=github)
 
 ## Foundations
 
@@ -90,4 +90,4 @@ It did not report a race on the executed paths. It is not proof of race freedom 
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the Go practice demo](https://www.mentaro.app/demo?topic=go&utm_source=github)
+[Try the Go practice demo](https://www.mentaro.app/demo/go?utm_source=github)

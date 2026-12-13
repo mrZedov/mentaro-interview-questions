@@ -1,6 +1,6 @@
 # RabbitMQ interview questions
 
-[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/rabbitmq) · [Try the RabbitMQ practice demo](https://www.mentaro.app/demo?topic=rabbitmq&utm_source=github)
+[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/rabbitmq) · [Try the RabbitMQ practice demo](https://www.mentaro.app/demo/rabbitmq?utm_source=github)
 
 ## Foundations
 
@@ -170,4 +170,4 @@ A consumer can hold many deliveries that other workers could otherwise process s
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the RabbitMQ practice demo](https://www.mentaro.app/demo?topic=rabbitmq&utm_source=github)
+[Try the RabbitMQ practice demo](https://www.mentaro.app/demo/rabbitmq?utm_source=github)

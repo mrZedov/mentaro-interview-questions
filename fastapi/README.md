@@ -1,6 +1,6 @@
 # FastAPI interview questions
 
-[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the FastAPI practice demo](https://www.mentaro.app/demo?topic=fastapi&utm_source=github)
+[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the FastAPI practice demo](https://www.mentaro.app/demo/fastapi?utm_source=github)
 
 ## Foundations
 
@@ -70,4 +70,4 @@ Pool sizes multiply across workers and replicas. Budget the total number of conn
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the FastAPI practice demo](https://www.mentaro.app/demo?topic=fastapi&utm_source=github)
+[Try the FastAPI practice demo](https://www.mentaro.app/demo/fastapi?utm_source=github)

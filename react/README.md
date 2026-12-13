@@ -1,6 +1,6 @@
 # React interview questions
 
-[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/react) · [Try the React practice demo](https://www.mentaro.app/demo?topic=react&utm_source=github)
+[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/react) · [Try the React practice demo](https://www.mentaro.app/demo/react?utm_source=github)
 
 ## Foundations
 
@@ -211,4 +211,4 @@ Consumers that read the context rerender when its value changes. Profile the aff
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the React practice demo](https://www.mentaro.app/demo?topic=react&utm_source=github)
+[Try the React practice demo](https://www.mentaro.app/demo/react?utm_source=github)

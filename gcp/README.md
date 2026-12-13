@@ -1,6 +1,6 @@
 # Google Cloud interview questions
 
-[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the Google Cloud practice demo](https://www.mentaro.app/demo?topic=gcp&utm_source=github)
+[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the Google Cloud practice demo](https://www.mentaro.app/demo/gcp?utm_source=github)
 
 ## Foundations
 
@@ -70,4 +70,4 @@ Compare revision configuration, startup logs, identity and secret access. Separa
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the Google Cloud practice demo](https://www.mentaro.app/demo?topic=gcp&utm_source=github)
+[Try the Google Cloud practice demo](https://www.mentaro.app/demo/gcp?utm_source=github)

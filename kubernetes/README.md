@@ -1,6 +1,6 @@
 # Kubernetes interview questions
 
-[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/kubernetes) · [Try the Kubernetes practice demo](https://www.mentaro.app/demo?topic=kubernetes&utm_source=github)
+[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/kubernetes) · [Try the Kubernetes practice demo](https://www.mentaro.app/demo/kubernetes?utm_source=github)
 
 ## Foundations
 
@@ -202,4 +202,4 @@ Scheduling considers requested CPU against available capacity. A CPU limit caps 
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the Kubernetes practice demo](https://www.mentaro.app/demo?topic=kubernetes&utm_source=github)
+[Try the Kubernetes practice demo](https://www.mentaro.app/demo/kubernetes?utm_source=github)

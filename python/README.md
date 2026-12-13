@@ -1,6 +1,6 @@
 # Python interview questions
 
-[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/python) · [Try the Python practice demo](https://www.mentaro.app/demo?topic=python&utm_source=github)
+[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/python) · [Try the Python practice demo](https://www.mentaro.app/demo/python?utm_source=github)
 
 ## Foundations
 
@@ -230,4 +230,4 @@ Structured concurrency and timeout machinery may not finish as intended. Use try
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the Python practice demo](https://www.mentaro.app/demo?topic=python&utm_source=github)
+[Try the Python practice demo](https://www.mentaro.app/demo/python?utm_source=github)

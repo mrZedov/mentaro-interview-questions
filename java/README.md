@@ -1,6 +1,6 @@
 # Java interview questions
 
-[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/java) · [Try the Java practice demo](https://www.mentaro.app/demo?topic=java&utm_source=github)
+[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/java) · [Try the Java practice demo](https://www.mentaro.app/demo/java?utm_source=github)
 
 ## Foundations
 
@@ -206,4 +206,4 @@ Calculate one deadline from a monotonic time source and give each wait only the 
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the Java practice demo](https://www.mentaro.app/demo?topic=java&utm_source=github)
+[Try the Java practice demo](https://www.mentaro.app/demo/java?utm_source=github)

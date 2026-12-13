@@ -1,6 +1,6 @@
 # TypeScript interview questions
 
-[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/typescript) · [Try the TypeScript practice demo](https://www.mentaro.app/demo?topic=typescript&utm_source=github)
+[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/typescript) · [Try the TypeScript practice demo](https://www.mentaro.app/demo/typescript?utm_source=github)
 
 ## Foundations
 
@@ -223,4 +223,4 @@ The caller may pass any value from the wider contract. Under strictFunctionTypes
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the TypeScript practice demo](https://www.mentaro.app/demo?topic=typescript&utm_source=github)
+[Try the TypeScript practice demo](https://www.mentaro.app/demo/typescript?utm_source=github)

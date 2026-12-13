@@ -1,6 +1,6 @@
 # Redis interview questions
 
-[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/redis) · [Try the Redis practice demo](https://www.mentaro.app/demo?topic=redis&utm_source=github)
+[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/redis) · [Try the Redis practice demo](https://www.mentaro.app/demo/redis?utm_source=github)
 
 ## Foundations
 
@@ -193,4 +193,4 @@ The increment may succeed and the process may fail before setting the expiry. Us
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the Redis practice demo](https://www.mentaro.app/demo?topic=redis&utm_source=github)
+[Try the Redis practice demo](https://www.mentaro.app/demo/redis?utm_source=github)

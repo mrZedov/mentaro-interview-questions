@@ -1,6 +1,6 @@
 # Qdrant interview questions
 
-[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the Qdrant practice demo](https://www.mentaro.app/demo?topic=qdrant&utm_source=github)
+[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the Qdrant practice demo](https://www.mentaro.app/demo/qdrant?utm_source=github)
 
 ## Foundations
 
@@ -70,4 +70,4 @@ Large writes consume indexing, memory and storage capacity. Batch ingestion, obs
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the Qdrant practice demo](https://www.mentaro.app/demo?topic=qdrant&utm_source=github)
+[Try the Qdrant practice demo](https://www.mentaro.app/demo/qdrant?utm_source=github)

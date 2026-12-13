@@ -1,6 +1,6 @@
 # PHP interview questions
 
-[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the PHP practice demo](https://www.mentaro.app/demo?topic=php&utm_source=github)
+[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the PHP practice demo](https://www.mentaro.app/demo/php?utm_source=github)
 
 ## Foundations
 
@@ -70,4 +70,4 @@ More workers consume memory and can overwhelm databases or other dependencies. C
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the PHP practice demo](https://www.mentaro.app/demo?topic=php&utm_source=github)
+[Try the PHP practice demo](https://www.mentaro.app/demo/php?utm_source=github)

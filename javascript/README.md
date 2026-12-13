@@ -1,6 +1,6 @@
 # JavaScript interview questions
 
-[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/javascript) · [Try the JavaScript practice demo](https://www.mentaro.app/demo?topic=javascript&utm_source=github)
+[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/javascript) · [Try the JavaScript practice demo](https://www.mentaro.app/demo/javascript?utm_source=github)
 
 ## Foundations
 
@@ -307,4 +307,4 @@ function optionalCount(text) {
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the JavaScript practice demo](https://www.mentaro.app/demo?topic=javascript&utm_source=github)
+[Try the JavaScript practice demo](https://www.mentaro.app/demo/javascript?utm_source=github)

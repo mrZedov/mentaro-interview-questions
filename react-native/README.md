@@ -1,6 +1,6 @@
 # React Native interview questions
 
-[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the React Native practice demo](https://www.mentaro.app/demo?topic=react-native&utm_source=github)
+[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the React Native practice demo](https://www.mentaro.app/demo/react-native?utm_source=github)
 
 ## Foundations
 
@@ -70,4 +70,4 @@ Collect symbolicated JavaScript and native crash data from the same build. Check
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the React Native practice demo](https://www.mentaro.app/demo?topic=react-native&utm_source=github)
+[Try the React Native practice demo](https://www.mentaro.app/demo/react-native?utm_source=github)

@@ -1,6 +1,6 @@
 # Node.js interview questions
 
-[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/nodejs) · [Try the Node.js practice demo](https://www.mentaro.app/demo?topic=node-js&utm_source=github)
+[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/nodejs) · [Try the Node.js practice demo](https://www.mentaro.app/demo/node-js?utm_source=github)
 
 ## Foundations
 
@@ -218,4 +218,4 @@ Each process has its own address space. In-memory invalidation affects only the 
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the Node.js practice demo](https://www.mentaro.app/demo?topic=node-js&utm_source=github)
+[Try the Node.js practice demo](https://www.mentaro.app/demo/node-js?utm_source=github)

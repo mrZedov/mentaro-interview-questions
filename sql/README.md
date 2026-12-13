@@ -1,6 +1,6 @@
 # SQL interview questions
 
-[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/sql) · [Try the SQL practice demo](https://www.mentaro.app/demo?topic=sql-language&utm_source=github)
+[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/sql) · [Try the SQL practice demo](https://www.mentaro.app/demo/sql-language?utm_source=github)
 
 ## Foundations
 
@@ -240,4 +240,4 @@ It discards equal output rows but does not fix a bad join or incorrect business 
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the SQL practice demo](https://www.mentaro.app/demo?topic=sql-language&utm_source=github)
+[Try the SQL practice demo](https://www.mentaro.app/demo/sql-language?utm_source=github)

@@ -1,6 +1,6 @@
 # Docker interview questions
 
-[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/docker) · [Try the Docker practice demo](https://www.mentaro.app/demo?topic=docker&utm_source=github)
+[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/docker) · [Try the Docker practice demo](https://www.mentaro.app/demo/docker?utm_source=github)
 
 ## Foundations
 
@@ -217,4 +217,4 @@ The mount covers the image contents at that path for the lifetime of the contain
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the Docker practice demo](https://www.mentaro.app/demo?topic=docker&utm_source=github)
+[Try the Docker practice demo](https://www.mentaro.app/demo/docker?utm_source=github)

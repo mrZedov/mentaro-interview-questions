@@ -1,6 +1,6 @@
 # AWS interview questions
 
-[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the AWS practice demo](https://www.mentaro.app/demo?topic=aws&utm_source=github)
+[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the AWS practice demo](https://www.mentaro.app/demo/aws?utm_source=github)
 
 ## Foundations
 
@@ -70,4 +70,4 @@ Restore into an isolated environment, measure restoration time, and check whethe
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the AWS practice demo](https://www.mentaro.app/demo?topic=aws&utm_source=github)
+[Try the AWS practice demo](https://www.mentaro.app/demo/aws?utm_source=github)

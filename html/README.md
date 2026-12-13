@@ -1,6 +1,6 @@
 # HTML interview questions
 
-[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the HTML practice demo](https://www.mentaro.app/demo?topic=html&utm_source=github)
+[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the HTML practice demo](https://www.mentaro.app/demo/html?utm_source=github)
 
 ## Foundations
 
@@ -70,4 +70,4 @@ Open it via keyboard, check initial focus and navigation inside it, dismiss it a
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the HTML practice demo](https://www.mentaro.app/demo?topic=html&utm_source=github)
+[Try the HTML practice demo](https://www.mentaro.app/demo/html?utm_source=github)

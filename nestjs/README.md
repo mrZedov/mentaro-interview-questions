@@ -1,6 +1,6 @@
 # NestJS interview questions
 
-[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/nestjs) · [Try the NestJS practice demo](https://www.mentaro.app/demo?topic=nestjs&utm_source=github)
+[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/nestjs) · [Try the NestJS practice demo](https://www.mentaro.app/demo/nestjs?utm_source=github)
 
 ## Foundations
 
@@ -161,4 +161,4 @@ Validation can check input shape, but a separate uniqueness lookup races with co
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the NestJS practice demo](https://www.mentaro.app/demo?topic=nestjs&utm_source=github)
+[Try the NestJS practice demo](https://www.mentaro.app/demo/nestjs?utm_source=github)

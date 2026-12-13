@@ -1,6 +1,6 @@
 # PostgreSQL interview questions
 
-[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/postgresql) · [Try the PostgreSQL practice demo](https://www.mentaro.app/demo?topic=postgresql&utm_source=github)
+[Explore this topic on Mentaro](https://www.mentaro.app/interview-questions/postgresql) · [Try the PostgreSQL practice demo](https://www.mentaro.app/demo/postgresql?utm_source=github)
 
 ## Foundations
 
@@ -203,4 +203,4 @@ More concurrent queries can increase lock waits, memory pressure and I/O content
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the PostgreSQL practice demo](https://www.mentaro.app/demo?topic=postgresql&utm_source=github)
+[Try the PostgreSQL practice demo](https://www.mentaro.app/demo/postgresql?utm_source=github)

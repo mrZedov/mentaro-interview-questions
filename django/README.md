@@ -1,6 +1,6 @@
 # Django interview questions
 
-[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the Django practice demo](https://www.mentaro.app/demo?topic=django&utm_source=github)
+[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the Django practice demo](https://www.mentaro.app/demo/django?utm_source=github)
 
 ## Foundations
 
@@ -70,4 +70,4 @@ Separate schema and data changes, process the data in bounded batches, and make 
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the Django practice demo](https://www.mentaro.app/demo?topic=django&utm_source=github)
+[Try the Django practice demo](https://www.mentaro.app/demo/django?utm_source=github)

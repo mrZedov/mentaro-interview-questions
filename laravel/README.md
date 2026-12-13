@@ -1,6 +1,6 @@
 # Laravel interview questions
 
-[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the Laravel practice demo](https://www.mentaro.app/demo?topic=laravel&utm_source=github)
+[Browse Mentaro’s web question catalog](https://www.mentaro.app/interview-questions) · [Try the Laravel practice demo](https://www.mentaro.app/demo/laravel?utm_source=github)
 
 ## Foundations
 
@@ -70,4 +70,4 @@ Inspect whether the effect survives before the job is acknowledged. Use an opera
 
 Original questions and answers by [Mentaro](https://www.mentaro.app/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-[Try the Laravel practice demo](https://www.mentaro.app/demo?topic=laravel&utm_source=github)
+[Try the Laravel practice demo](https://www.mentaro.app/demo/laravel?utm_source=github)
